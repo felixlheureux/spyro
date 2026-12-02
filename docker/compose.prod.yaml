@@ -1,0 +1,152 @@
+# Self-hosted deployment behind a Cloudflare Tunnel. Deploy with `pnpm deploy:up`
+# (docs/DEPLOYMENT.md). Nothing is published on the host: cloudflared
+# reaches `caddy` on the internal network.
+name: spyro
+
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: 10m
+    max-file: '3'
+
+x-app: &app
+  build:
+    context: ..
+    dockerfile: docker/Dockerfile
+    target: app
+  image: spyro-app
+  init: true
+  restart: unless-stopped
+  logging: *logging
+
+x-app-env: &app-env
+  NODE_ENV: production
+  LOG_LEVEL: info
+  DATABASE_URL: postgresql://spyro:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in docker/.env}@db:5432/spyro
+  API_BASE_URL: http://api:8080
+  FIRE_RUNNER_BASE_URL: http://fire-runner:8081
+
+services:
+  db:
+    image: postgis/postgis:18-3.6
+    # Upstream publishes amd64 only.
+    platform: linux/amd64
+    restart: unless-stopped
+    logging: *logging
+    environment:
+      POSTGRES_DB: spyro
+      POSTGRES_USER: spyro
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in docker/.env}
+    healthcheck:
+      # TCP: on first start the image runs a socket-only init server that must not count as ready.
+      test: ['CMD-SHELL', 'pg_isready -h 127.0.0.1 -U spyro -d spyro']
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - postgres-data:/var/lib/postgresql
+
+  # Runs on every deploy: migrations, then the same idempotent data preparation as `pnpm dev`.
+  migrate:
+    <<: *app
+    restart: 'no'
+    working_dir: /app/apps/api
+    command:
+      - sh
+      - -c
+      - node --import tsx src/platform/database/migrate.ts && node --import tsx src/platform/database/prepare-dev.ts
+    environment: *app-env
+    depends_on:
+      db:
+        condition: service_healthy
+
+  api:
+    <<: *app
+    working_dir: /app/apps/api
+    command: ['node', '--import', 'tsx', 'src/server.ts']
+    environment:
+      <<: *app-env
+      API_PORT: 8080
+      TWILIO_ACCOUNT_SID: ${TWILIO_ACCOUNT_SID:-}
+      TWILIO_API_KEY_SID: ${TWILIO_API_KEY_SID:-}
+      TWILIO_API_KEY_SECRET: ${TWILIO_API_KEY_SECRET:-}
+      TWILIO_TWIML_APP_SID: ${TWILIO_TWIML_APP_SID:-}
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://localhost:8080/api/ready').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 20s
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  fire-runner:
+    <<: *app
+    working_dir: /app/apps/fire-runner
+    command: ['node', '--import', 'tsx', 'src/index.ts']
+    environment:
+      <<: *app-env
+      FIRE_RUNNER_PORT: 8081
+      FIRE_RUNNER_HOST: 0.0.0.0
+    depends_on:
+      api:
+        condition: service_healthy
+
+  iot-worker:
+    <<: *app
+    working_dir: /app/apps/iot-worker
+    command: ['node', '--import', 'tsx', 'src/index.ts']
+    environment:
+      <<: *app-env
+      IOT_WORKER_ID: iot-worker-1
+    depends_on:
+      api:
+        condition: service_healthy
+
+  # Clears telemetry, alerts, fire and call history every midnight, Quebec time.
+  reset:
+    <<: *app
+    working_dir: /app/apps/api
+    command: ['node', '--import', 'tsx', 'src/platform/database/daily-reset.ts']
+    environment:
+      <<: *app-env
+      TZ: America/Toronto
+    depends_on:
+      api:
+        condition: service_healthy
+
+  caddy:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+      target: web
+      args:
+        VITE_MAP_STYLE_URL: ${VITE_MAP_STYLE_URL:-}
+    image: spyro-web
+    restart: unless-stopped
+    logging: *logging
+    volumes:
+      - caddy-data:/data
+    depends_on:
+      api:
+        condition: service_healthy
+
+  cloudflared:
+    # Cloudflare retires old connector versions; each deploy pulls the current one.
+    image: cloudflare/cloudflared:latest
+    command: ['tunnel', '--no-autoupdate', 'run']
+    restart: unless-stopped
+    logging: *logging
+    environment:
+      TUNNEL_TOKEN: ${CLOUDFLARE_TUNNEL_TOKEN:?set CLOUDFLARE_TUNNEL_TOKEN in docker/.env}
+    depends_on:
+      - caddy
+
+volumes:
+  postgres-data:
+  caddy-data:

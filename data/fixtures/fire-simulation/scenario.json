@@ -1,0 +1,376 @@
+{
+  "cells": [
+    {
+      "cellId": "example-grid-v1:0:0",
+      "column": 0,
+      "row": 0,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-74.5, 46.2],
+            [-74.4995, 46.2],
+            [-74.4995, 46.2005],
+            [-74.5, 46.2005],
+            [-74.5, 46.2]
+          ]
+        ]
+      },
+      "isWater": false
+    },
+    {
+      "cellId": "example-grid-v1:1:0",
+      "column": 1,
+      "row": 0,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-74.4995, 46.2],
+            [-74.499, 46.2],
+            [-74.499, 46.2005],
+            [-74.4995, 46.2005],
+            [-74.4995, 46.2]
+          ]
+        ]
+      },
+      "isWater": false
+    },
+    {
+      "cellId": "example-grid-v1:2:0",
+      "column": 2,
+      "row": 0,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-74.499, 46.2],
+            [-74.4985, 46.2],
+            [-74.4985, 46.2005],
+            [-74.499, 46.2005],
+            [-74.499, 46.2]
+          ]
+        ]
+      },
+      "isWater": false
+    }
+  ],
+  "startRequest": {
+    "ignitionPoint": {
+      "type": "Point",
+      "coordinates": [-74.49975, 46.20025]
+    }
+  },
+  "startResponse": {
+    "simulationId": "550e8400-e29b-41d4-a716-446655440000",
+    "ignitionCellId": "example-grid-v1:0:0",
+    "ignitedAt": "2026-11-11T12:00:00.000Z",
+    "weather": {
+      "observedAt": "2026-11-11T12:00:00.000Z",
+      "temperature": 18.5,
+      "humidity": 45,
+      "windSpeed": 12,
+      "windDirection": 270,
+      "sources": {
+        "temperature": "historical",
+        "humidity": "historical",
+        "wind": "historical"
+      }
+    }
+  },
+  "initialCombustion": {
+    "simulationId": "550e8400-e29b-41d4-a716-446655440000",
+    "cellId": "example-grid-v1:0:0",
+    "ignitedAt": "2026-11-11T12:00:00.000Z",
+    "burnDurationMs": 10000
+  },
+  "batches": [
+    {
+      "items": [
+        {
+          "simulationId": "550e8400-e29b-41d4-a716-446655440000",
+          "cellId": "example-grid-v1:1:0",
+          "ignitedAt": "2026-11-11T12:00:05.000Z",
+          "burnDurationMs": 10000
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "simulationId": "550e8400-e29b-41d4-a716-446655440000",
+          "cellId": "example-grid-v1:2:0",
+          "ignitedAt": "2026-11-11T12:00:12.000Z",
+          "burnDurationMs": 10000
+        }
+      ]
+    }
+  ],
+  "snapshots": {
+    "beforeIgnition": {
+      "simulationId": "550e8400-e29b-41d4-a716-446655440000",
+      "asOf": "2026-11-11T11:59:59.999Z",
+      "cells": []
+    },
+    "initial": {
+      "simulationId": "550e8400-e29b-41d4-a716-446655440000",
+      "asOf": "2026-11-11T12:00:00.000Z",
+      "cells": [
+        {
+          "cellId": "example-grid-v1:0:0",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [-74.5, 46.2],
+                [-74.4995, 46.2],
+                [-74.4995, 46.2005],
+                [-74.5, 46.2005],
+                [-74.5, 46.2]
+              ]
+            ]
+          },
+          "state": "burning"
+        }
+      ]
+    },
+    "afterFirstBatch": {
+      "simulationId": "550e8400-e29b-41d4-a716-446655440000",
+      "asOf": "2026-11-11T12:00:05.000Z",
+      "cells": [
+        {
+          "cellId": "example-grid-v1:0:0",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [-74.5, 46.2],
+                [-74.4995, 46.2],
+                [-74.4995, 46.2005],
+                [-74.5, 46.2005],
+                [-74.5, 46.2]
+              ]
+            ]
+          },
+          "state": "burning"
+        },
+        {
+          "cellId": "example-grid-v1:1:0",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [-74.4995, 46.2],
+                [-74.499, 46.2],
+                [-74.499, 46.2005],
+                [-74.4995, 46.2005],
+                [-74.4995, 46.2]
+              ]
+            ]
+          },
+          "state": "burning"
+        }
+      ]
+    },
+    "firstBurned": {
+      "simulationId": "550e8400-e29b-41d4-a716-446655440000",
+      "asOf": "2026-11-11T12:00:10.000Z",
+      "cells": [
+        {
+          "cellId": "example-grid-v1:0:0",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [-74.5, 46.2],
+                [-74.4995, 46.2],
+                [-74.4995, 46.2005],
+                [-74.5, 46.2005],
+                [-74.5, 46.2]
+              ]
+            ]
+          },
+          "state": "burned"
+        },
+        {
+          "cellId": "example-grid-v1:1:0",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [-74.4995, 46.2],
+                [-74.499, 46.2],
+                [-74.499, 46.2005],
+                [-74.4995, 46.2005],
+                [-74.4995, 46.2]
+              ]
+            ]
+          },
+          "state": "burning"
+        }
+      ]
+    },
+    "afterSecondBatch": {
+      "simulationId": "550e8400-e29b-41d4-a716-446655440000",
+      "asOf": "2026-11-11T12:00:12.000Z",
+      "cells": [
+        {
+          "cellId": "example-grid-v1:0:0",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [-74.5, 46.2],
+                [-74.4995, 46.2],
+                [-74.4995, 46.2005],
+                [-74.5, 46.2005],
+                [-74.5, 46.2]
+              ]
+            ]
+          },
+          "state": "burned"
+        },
+        {
+          "cellId": "example-grid-v1:1:0",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [-74.4995, 46.2],
+                [-74.499, 46.2],
+                [-74.499, 46.2005],
+                [-74.4995, 46.2005],
+                [-74.4995, 46.2]
+              ]
+            ]
+          },
+          "state": "burning"
+        },
+        {
+          "cellId": "example-grid-v1:2:0",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [-74.499, 46.2],
+                [-74.4985, 46.2],
+                [-74.4985, 46.2005],
+                [-74.499, 46.2005],
+                [-74.499, 46.2]
+              ]
+            ]
+          },
+          "state": "burning"
+        }
+      ]
+    },
+    "secondBurned": {
+      "simulationId": "550e8400-e29b-41d4-a716-446655440000",
+      "asOf": "2026-11-11T12:00:15.000Z",
+      "cells": [
+        {
+          "cellId": "example-grid-v1:0:0",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [-74.5, 46.2],
+                [-74.4995, 46.2],
+                [-74.4995, 46.2005],
+                [-74.5, 46.2005],
+                [-74.5, 46.2]
+              ]
+            ]
+          },
+          "state": "burned"
+        },
+        {
+          "cellId": "example-grid-v1:1:0",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [-74.4995, 46.2],
+                [-74.499, 46.2],
+                [-74.499, 46.2005],
+                [-74.4995, 46.2005],
+                [-74.4995, 46.2]
+              ]
+            ]
+          },
+          "state": "burned"
+        },
+        {
+          "cellId": "example-grid-v1:2:0",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [-74.499, 46.2],
+                [-74.4985, 46.2],
+                [-74.4985, 46.2005],
+                [-74.499, 46.2005],
+                [-74.499, 46.2]
+              ]
+            ]
+          },
+          "state": "burning"
+        }
+      ]
+    },
+    "completed": {
+      "simulationId": "550e8400-e29b-41d4-a716-446655440000",
+      "asOf": "2026-11-11T12:00:22.000Z",
+      "cells": [
+        {
+          "cellId": "example-grid-v1:0:0",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [-74.5, 46.2],
+                [-74.4995, 46.2],
+                [-74.4995, 46.2005],
+                [-74.5, 46.2005],
+                [-74.5, 46.2]
+              ]
+            ]
+          },
+          "state": "burned"
+        },
+        {
+          "cellId": "example-grid-v1:1:0",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [-74.4995, 46.2],
+                [-74.499, 46.2],
+                [-74.499, 46.2005],
+                [-74.4995, 46.2005],
+                [-74.4995, 46.2]
+              ]
+            ]
+          },
+          "state": "burned"
+        },
+        {
+          "cellId": "example-grid-v1:2:0",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [-74.499, 46.2],
+                [-74.4985, 46.2],
+                [-74.4985, 46.2005],
+                [-74.499, 46.2005],
+                [-74.499, 46.2]
+              ]
+            ]
+          },
+          "state": "burned"
+        }
+      ]
+    }
+  }
+}

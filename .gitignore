@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+*.tsbuildinfo
+.vite/
+.turbo/
+
+# Test & runtime artifacts
+coverage/
+logs/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+docker/.env
+
+# Local raw data downloads
+data/raw/
+
+# OS files
+.DS_Store

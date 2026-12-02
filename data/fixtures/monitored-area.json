@@ -1,0 +1,19 @@
+{
+  "type": "Feature",
+  "properties": {
+    "name": "Mont-Tremblant Monitored Zone (5x5 km)",
+    "areaKm2": 25.0
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [-74.53, 46.18],
+        [-74.47, 46.18],
+        [-74.47, 46.22],
+        [-74.53, 46.22],
+        [-74.53, 46.18]
+      ]
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+# Production only. Plain HTTP: the Cloudflare Tunnel terminates HTTPS.
+:80 {
+	encode zstd gzip
+
+	# Same-origin API, as the Vite dev proxy does locally.
+	handle /api/* {
+		reverse_proxy api:8080
+	}
+
+	handle {
+		root * /srv
+		# Hashed build assets never change; index.html must always be revalidated.
+		header /assets/* Cache-Control "public, max-age=31536000, immutable"
+		header / Cache-Control "no-cache"
+		try_files {path} /index.html
+		file_server
+	}
+}

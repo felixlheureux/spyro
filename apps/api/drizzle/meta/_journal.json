@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1789066140333,
+      "tag": "0000_curvy_pete_wisdom",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1793047503785,
+      "tag": "0001_replace_sensor_status_with_disabled_at",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1793369742870,
+      "tag": "0002_allow_null_telemetry",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1794432297025,
+      "tag": "0003_add_static_fire_cells",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1794434014886,
+      "tag": "0004_add_cell_combustions_and_states",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1794676429483,
+      "tag": "0005_add_alerts",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1795708919249,
+      "tag": "0006_add_calls",
+      "breakpoints": true
+    }
+  ]
+}

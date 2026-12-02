@@ -1,0 +1,14 @@
+packages:
+  - 'apps/*'
+  - 'packages/*'
+
+allowBuilds:
+  cpu-features: true
+  esbuild: true
+  lefthook: true
+  msw: true
+  protobufjs: true
+  ssh2: true
+
+onlyBuiltDependencies:
+  - lefthook

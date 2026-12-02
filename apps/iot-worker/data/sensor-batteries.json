@@ -1,0 +1,404 @@
+{
+  "sensors": [
+    {
+      "code": "SN-TREMBLANT-001",
+      "battery": 94
+    },
+    {
+      "code": "SN-TREMBLANT-002",
+      "battery": 77
+    },
+    {
+      "code": "SN-TREMBLANT-003",
+      "battery": 62
+    },
+    {
+      "code": "SN-TREMBLANT-004",
+      "battery": 78
+    },
+    {
+      "code": "SN-TREMBLANT-005",
+      "battery": 63
+    },
+    {
+      "code": "SN-TREMBLANT-006",
+      "battery": 61
+    },
+    {
+      "code": "SN-TREMBLANT-007",
+      "battery": 96
+    },
+    {
+      "code": "SN-TREMBLANT-008",
+      "battery": 82
+    },
+    {
+      "code": "SN-TREMBLANT-009",
+      "battery": 75
+    },
+    {
+      "code": "SN-TREMBLANT-010",
+      "battery": 82
+    },
+    {
+      "code": "SN-TREMBLANT-011",
+      "battery": 91
+    },
+    {
+      "code": "SN-TREMBLANT-012",
+      "battery": 96
+    },
+    {
+      "code": "SN-TREMBLANT-013",
+      "battery": 67
+    },
+    {
+      "code": "SN-TREMBLANT-014",
+      "battery": 80
+    },
+    {
+      "code": "SN-TREMBLANT-015",
+      "battery": 82
+    },
+    {
+      "code": "SN-TREMBLANT-016",
+      "battery": 63
+    },
+    {
+      "code": "SN-TREMBLANT-017",
+      "battery": 61
+    },
+    {
+      "code": "SN-TREMBLANT-018",
+      "battery": 75
+    },
+    {
+      "code": "SN-TREMBLANT-019",
+      "battery": 92
+    },
+    {
+      "code": "SN-TREMBLANT-020",
+      "battery": 88
+    },
+    {
+      "code": "SN-TREMBLANT-021",
+      "battery": 97
+    },
+    {
+      "code": "SN-TREMBLANT-022",
+      "battery": 90
+    },
+    {
+      "code": "SN-TREMBLANT-023",
+      "battery": 91
+    },
+    {
+      "code": "SN-TREMBLANT-024",
+      "battery": 90
+    },
+    {
+      "code": "SN-TREMBLANT-025",
+      "battery": 87
+    },
+    {
+      "code": "SN-TREMBLANT-026",
+      "battery": 79
+    },
+    {
+      "code": "SN-TREMBLANT-027",
+      "battery": 79
+    },
+    {
+      "code": "SN-TREMBLANT-028",
+      "battery": 87
+    },
+    {
+      "code": "SN-TREMBLANT-029",
+      "battery": 100
+    },
+    {
+      "code": "SN-TREMBLANT-030",
+      "battery": 70
+    },
+    {
+      "code": "SN-TREMBLANT-031",
+      "battery": 95
+    },
+    {
+      "code": "SN-TREMBLANT-032",
+      "battery": 87
+    },
+    {
+      "code": "SN-TREMBLANT-033",
+      "battery": 87
+    },
+    {
+      "code": "SN-TREMBLANT-034",
+      "battery": 90
+    },
+    {
+      "code": "SN-TREMBLANT-035",
+      "battery": 78
+    },
+    {
+      "code": "SN-TREMBLANT-036",
+      "battery": 69
+    },
+    {
+      "code": "SN-TREMBLANT-037",
+      "battery": 80
+    },
+    {
+      "code": "SN-TREMBLANT-038",
+      "battery": 95
+    },
+    {
+      "code": "SN-TREMBLANT-039",
+      "battery": 77
+    },
+    {
+      "code": "SN-TREMBLANT-040",
+      "battery": 100
+    },
+    {
+      "code": "SN-TREMBLANT-041",
+      "battery": 76
+    },
+    {
+      "code": "SN-TREMBLANT-042",
+      "battery": 89
+    },
+    {
+      "code": "SN-TREMBLANT-043",
+      "battery": 93
+    },
+    {
+      "code": "SN-TREMBLANT-044",
+      "battery": 89
+    },
+    {
+      "code": "SN-TREMBLANT-045",
+      "battery": 67
+    },
+    {
+      "code": "SN-TREMBLANT-046",
+      "battery": 78
+    },
+    {
+      "code": "SN-TREMBLANT-047",
+      "battery": 71
+    },
+    {
+      "code": "SN-TREMBLANT-048",
+      "battery": 100
+    },
+    {
+      "code": "SN-TREMBLANT-049",
+      "battery": 80
+    },
+    {
+      "code": "SN-TREMBLANT-050",
+      "battery": 84
+    },
+    {
+      "code": "SN-TREMBLANT-051",
+      "battery": 75
+    },
+    {
+      "code": "SN-TREMBLANT-052",
+      "battery": 77
+    },
+    {
+      "code": "SN-TREMBLANT-053",
+      "battery": 92
+    },
+    {
+      "code": "SN-TREMBLANT-054",
+      "battery": 98
+    },
+    {
+      "code": "SN-TREMBLANT-055",
+      "battery": 100
+    },
+    {
+      "code": "SN-TREMBLANT-056",
+      "battery": 82
+    },
+    {
+      "code": "SN-TREMBLANT-057",
+      "battery": 96
+    },
+    {
+      "code": "SN-TREMBLANT-058",
+      "battery": 91
+    },
+    {
+      "code": "SN-TREMBLANT-059",
+      "battery": 63
+    },
+    {
+      "code": "SN-TREMBLANT-060",
+      "battery": 78
+    },
+    {
+      "code": "SN-TREMBLANT-061",
+      "battery": 62
+    },
+    {
+      "code": "SN-TREMBLANT-062",
+      "battery": 87
+    },
+    {
+      "code": "SN-TREMBLANT-063",
+      "battery": 90
+    },
+    {
+      "code": "SN-TREMBLANT-064",
+      "battery": 70
+    },
+    {
+      "code": "SN-TREMBLANT-065",
+      "battery": 82
+    },
+    {
+      "code": "SN-TREMBLANT-066",
+      "battery": 79
+    },
+    {
+      "code": "SN-TREMBLANT-067",
+      "battery": 94
+    },
+    {
+      "code": "SN-TREMBLANT-068",
+      "battery": 80
+    },
+    {
+      "code": "SN-TREMBLANT-069",
+      "battery": 89
+    },
+    {
+      "code": "SN-TREMBLANT-070",
+      "battery": 77
+    },
+    {
+      "code": "SN-TREMBLANT-071",
+      "battery": 64
+    },
+    {
+      "code": "SN-TREMBLANT-072",
+      "battery": 78
+    },
+    {
+      "code": "SN-TREMBLANT-073",
+      "battery": 79
+    },
+    {
+      "code": "SN-TREMBLANT-074",
+      "battery": 92
+    },
+    {
+      "code": "SN-TREMBLANT-075",
+      "battery": 60
+    },
+    {
+      "code": "SN-TREMBLANT-076",
+      "battery": 96
+    },
+    {
+      "code": "SN-TREMBLANT-077",
+      "battery": 67
+    },
+    {
+      "code": "SN-TREMBLANT-078",
+      "battery": 92
+    },
+    {
+      "code": "SN-TREMBLANT-079",
+      "battery": 80
+    },
+    {
+      "code": "SN-TREMBLANT-080",
+      "battery": 83
+    },
+    {
+      "code": "SN-TREMBLANT-081",
+      "battery": 91
+    },
+    {
+      "code": "SN-TREMBLANT-082",
+      "battery": 82
+    },
+    {
+      "code": "SN-TREMBLANT-083",
+      "battery": 99
+    },
+    {
+      "code": "SN-TREMBLANT-084",
+      "battery": 73
+    },
+    {
+      "code": "SN-TREMBLANT-085",
+      "battery": 87
+    },
+    {
+      "code": "SN-TREMBLANT-086",
+      "battery": 87
+    },
+    {
+      "code": "SN-TREMBLANT-087",
+      "battery": 70
+    },
+    {
+      "code": "SN-TREMBLANT-088",
+      "battery": 70
+    },
+    {
+      "code": "SN-TREMBLANT-089",
+      "battery": 89
+    },
+    {
+      "code": "SN-TREMBLANT-090",
+      "battery": 76
+    },
+    {
+      "code": "SN-TREMBLANT-091",
+      "battery": 90
+    },
+    {
+      "code": "SN-TREMBLANT-092",
+      "battery": 82
+    },
+    {
+      "code": "SN-TREMBLANT-093",
+      "battery": 80
+    },
+    {
+      "code": "SN-TREMBLANT-094",
+      "battery": 98
+    },
+    {
+      "code": "SN-TREMBLANT-095",
+      "battery": 99
+    },
+    {
+      "code": "SN-TREMBLANT-096",
+      "battery": 65
+    },
+    {
+      "code": "SN-TREMBLANT-097",
+      "battery": 92
+    },
+    {
+      "code": "SN-TREMBLANT-098",
+      "battery": 62
+    },
+    {
+      "code": "SN-TREMBLANT-099",
+      "battery": 94
+    },
+    {
+      "code": "SN-TREMBLANT-100",
+      "battery": 85
+    }
+  ]
+}

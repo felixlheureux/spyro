@@ -1,0 +1,22 @@
+services:
+  db:
+    image: postgis/postgis:18-3.6
+    # Upstream publishes amd64 only; Docker Desktop emulates it on Apple Silicon.
+    platform: linux/amd64
+    container_name: spyro-db
+    environment:
+      POSTGRES_DB: spyro
+      POSTGRES_USER: spyro
+      POSTGRES_PASSWORD: spyro
+    ports:
+      - '5432:5432'
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U spyro -d spyro']
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - postgres-data:/var/lib/postgresql
+
+volumes:
+  postgres-data:

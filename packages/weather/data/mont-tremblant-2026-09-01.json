@@ -1,0 +1,221 @@
+{
+  "source": {
+    "name": "Environnement et Changement climatique Canada — MSC GeoMet",
+    "url": "https://api.weather.gc.ca/collections/climate-hourly/items?f=json&CLIMATE_IDENTIFIER=7045335&datetime=2026-08-31T23%3A00%3A00Z%2F2026-09-01T23%3A00%3A00Z&limit=100",
+    "rawFile": "data/raw/weather/mont-tremblant-2026-09-01.json"
+  },
+  "station": {
+    "id": "7045335",
+    "name": "MONT-TREMBLANT"
+  },
+  "date": "2026-09-01",
+  "timeZone": "America/Toronto",
+  "units": {
+    "temperature": "°C",
+    "humidity": "%",
+    "windSpeed": "km/h",
+    "windDirection": "degrees"
+  },
+  "observations": [
+    {
+      "observedAt": "2026-09-01T04:00:00Z",
+      "temperature": 13.1,
+      "humidity": 93,
+      "windSpeed": 0,
+      "windDirection": 0,
+      "smoke": 0
+    },
+    {
+      "observedAt": "2026-09-01T05:00:00Z",
+      "temperature": 12.2,
+      "humidity": 94,
+      "windSpeed": 0,
+      "windDirection": 0,
+      "smoke": 0
+    },
+    {
+      "observedAt": "2026-09-01T06:00:00Z",
+      "temperature": 13.1,
+      "humidity": 93,
+      "windSpeed": 0,
+      "windDirection": 0,
+      "smoke": 0
+    },
+    {
+      "observedAt": "2026-09-01T07:00:00Z",
+      "temperature": 12.9,
+      "humidity": 93,
+      "windSpeed": 0,
+      "windDirection": 0,
+      "smoke": 0
+    },
+    {
+      "observedAt": "2026-09-01T08:00:00Z",
+      "temperature": 12.5,
+      "humidity": 93,
+      "windSpeed": 0,
+      "windDirection": 0,
+      "smoke": 0
+    },
+    {
+      "observedAt": "2026-09-01T09:00:00Z",
+      "temperature": 12.1,
+      "humidity": 94,
+      "windSpeed": 0,
+      "windDirection": 0,
+      "smoke": 0
+    },
+    {
+      "observedAt": "2026-09-01T10:00:00Z",
+      "temperature": 12.4,
+      "humidity": 94,
+      "windSpeed": 0,
+      "windDirection": 0,
+      "smoke": 0
+    },
+    {
+      "observedAt": "2026-09-01T11:00:00Z",
+      "temperature": 12.4,
+      "humidity": 93,
+      "windSpeed": 0,
+      "windDirection": 0,
+      "smoke": 0
+    },
+    {
+      "observedAt": "2026-09-01T12:00:00Z",
+      "temperature": 14.8,
+      "humidity": 82,
+      "windSpeed": 5,
+      "windDirection": 110,
+      "smoke": 0
+    },
+    {
+      "observedAt": "2026-09-01T13:00:00Z",
+      "temperature": 16.6,
+      "humidity": 75,
+      "windSpeed": 4,
+      "windDirection": 100,
+      "smoke": 0
+    },
+    {
+      "observedAt": "2026-09-01T14:00:00Z",
+      "temperature": 19.5,
+      "humidity": 62,
+      "windSpeed": 6,
+      "windDirection": 100,
+      "smoke": 0
+    },
+    {
+      "observedAt": "2026-09-01T15:00:00Z",
+      "temperature": 21.1,
+      "humidity": 50,
+      "windSpeed": 6,
+      "windDirection": 110,
+      "smoke": 0
+    },
+    {
+      "observedAt": "2026-09-01T16:00:00Z",
+      "temperature": 22.5,
+      "humidity": 49,
+      "windSpeed": 7,
+      "windDirection": 70,
+      "smoke": 0
+    },
+    {
+      "observedAt": "2026-09-01T17:00:00Z",
+      "temperature": 23.4,
+      "humidity": 48,
+      "windSpeed": 7,
+      "windDirection": 120,
+      "smoke": 0
+    },
+    {
+      "observedAt": "2026-09-01T18:00:00Z",
+      "temperature": 23.8,
+      "humidity": 45,
+      "windSpeed": 6,
+      "windDirection": 120,
+      "smoke": 0
+    },
+    {
+      "observedAt": "2026-09-01T19:00:00Z",
+      "temperature": 23.9,
+      "humidity": 42,
+      "windSpeed": 6,
+      "windDirection": 110,
+      "smoke": 0
+    },
+    {
+      "observedAt": "2026-09-01T20:00:00Z",
+      "temperature": 23.7,
+      "humidity": 44,
+      "windSpeed": 6,
+      "windDirection": 100,
+      "smoke": 0
+    },
+    {
+      "observedAt": "2026-09-01T21:00:00Z",
+      "temperature": 21.8,
+      "humidity": 51,
+      "windSpeed": 3,
+      "windDirection": 100,
+      "smoke": 0
+    },
+    {
+      "observedAt": "2026-09-01T22:00:00Z",
+      "temperature": 21,
+      "humidity": 48,
+      "windSpeed": 4,
+      "windDirection": 80,
+      "smoke": 0
+    },
+    {
+      "observedAt": "2026-09-01T23:00:00Z",
+      "temperature": 18,
+      "humidity": 65,
+      "windSpeed": 0,
+      "windDirection": 0,
+      "smoke": 0
+    },
+    {
+      "observedAt": "2026-09-02T00:00:00Z",
+      "temperature": 15.4,
+      "humidity": 74,
+      "windSpeed": 3,
+      "windDirection": 60,
+      "smoke": 0
+    },
+    {
+      "observedAt": "2026-09-02T01:00:00Z",
+      "temperature": 14.8,
+      "humidity": 77,
+      "windSpeed": 0,
+      "windDirection": 0,
+      "smoke": 0
+    },
+    {
+      "observedAt": "2026-09-02T02:00:00Z",
+      "temperature": 14.2,
+      "humidity": 80,
+      "windSpeed": 0,
+      "windDirection": 0,
+      "smoke": 0
+    },
+    {
+      "observedAt": "2026-09-02T03:00:00Z",
+      "temperature": 14.5,
+      "humidity": 80,
+      "windSpeed": 0,
+      "windDirection": 0,
+      "smoke": 0
+    },
+    {
+      "observedAt": "2026-09-02T04:00:00Z",
+      "temperature": 14.6,
+      "humidity": 82,
+      "windSpeed": 4,
+      "windDirection": 20,
+      "smoke": 0
+    }
+  ]
+}
